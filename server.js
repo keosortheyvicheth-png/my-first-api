@@ -8,6 +8,7 @@ const authRoutes = require('./src/routes/authRoutes');
 const productRoutes = require('./src/routes/productRoutes');
 
 const app = express();
+app.set('trust proxy', 1);
 const PORT = process.env.PORT || 3000;
 
 // ១. ការពារ HTTP Headers និងបើកសិទ្ធិ CORS
